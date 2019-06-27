@@ -23,5 +23,6 @@ molecule --debug test -s name_of_your_scenario
 ```
 molecule --debug create -s name_of_your_scenario
 molecule --debug converge -s name_of_your_scenario
+molecule --debug test -s name_of_your_scenario
 ```
 

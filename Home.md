@@ -2,4 +2,4 @@ Aurora is an installation automation tool using Ansible. It uses Molecule for te
 
 For example, it's possible to use Aurora to install Docker, download the specified image and create a new container for you. It will also create a desktop icon to start the container and launch the hand.
 
-Ansible user guide is available here: [https://docs.ansible.com/ansible/latest/user_guide/index.html](here)
+Ansible user guide is available [here](https://docs.ansible.com/ansible/latest/user_guide/index.html)

@@ -1,4 +1,3 @@
-* [Home](home)
 * [Introduction](Introduction)
 * [Development](Development)
 * [Testing](Testing)

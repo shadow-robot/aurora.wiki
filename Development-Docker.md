@@ -10,6 +10,16 @@ Instructions on how to use this:
 ```
 docker run -it --name aurora_dev -e DISPLAY -e QT_X11_NO_MITSHM=1 -e LOCAL_USER_ID=$(id -u)     -v /var/run/docker.sock:/var/run/docker.sock     -v /tmp/.X11-unix:/tmp/.X11-unix:rw shadowrobot/aurora-molecule-devel:bionic
 ```
-
-
-
+4. Once the container has launched, clone aurora to it:
+```
+git clone https://github.com/shadow-robot/aurora.git
+```
+5. Go into the aurora folder:
+```
+cd aurora
+```
+6. Open Visual Studio Code which is already installed inside the Docker container:
+```
+code
+```
+7. Open the aurora folder in Visual Studio Code

@@ -19,5 +19,6 @@
 * [Roles] (Roles)
 * Molecule tests
    * [Docker](Docker)
-   * [AWS_EC2](AWS_EC2)
-* [Syntax&rules](Syntax&rules)
+   * [EC2](EC2)
+* [Syntax](Syntax)
+* [Rules](Rules)

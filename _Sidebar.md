@@ -16,7 +16,7 @@
    * [install_software](install_software)
    * [install_python3](install_python3)
 * [Inventories](Inventories)
-* [Roles] (Roles)
+* [Roles](Roles)
 * Molecule tests
    * [Docker](Docker)
    * [EC2](EC2)
